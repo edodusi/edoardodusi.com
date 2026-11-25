@@ -150,7 +150,7 @@ All numbers are medians on an Apple M5 Pro, Node 26, esbuild 0.28 and Chrome 156
 | lodash-es, 5 functions | 10 ms | 9 ms | 40 ms |
 | lodash-es, everything | 19 ms | 21 ms | 59 ms |
 
-The static output lands within a few percent of esbuild on size and startup. esbuild still builds about twice as fast, which is fair: it is a production tool written in Go, and rowpack is a toy written in JavaScript that talks to SQLite. The SQL engine adds 30 to 40 ms, and about half of that is booting 685 KB of SQLite before the first module is linked.
+The static output lands within a few percent of esbuild on size and startup. esbuild still builds about twice as fast, which is fair: it is a production tool written in Go, and rowpack is a toy written in JavaScript that talks to SQLite. The SQL engine adds 30 to 40 ms, and about half of that is booting 688 KB of SQLite before the first module is linked.
 
 For scale, the prototype took 1.6 seconds to build TodoMVC on my desktop and 2.4 to 2.8 seconds for lodash-es on the laptop, with no tree-shaking and an 8 MB database.
 
