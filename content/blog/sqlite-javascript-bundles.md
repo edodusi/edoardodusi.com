@@ -205,7 +205,7 @@ The numbers, from the deployed site:
 
 If several people open the page at the same moment, only one build runs. The function takes a lock with an S3 conditional write (`If-None-Match: *`), which only succeeds if the object does not exist yet, and the others see "another visitor started this build" until the result is ready. I tested it with three simultaneous first visits: one build, three finished pages.
 
-The page itself is a three.js scene with one box per module of its own bundle, sized by the bytes it shipped and read from the bundle database. The site draws its own build.
+The page itself is a three.js scene with one box per module of its own bundle, sized by the bytes it shipped and read from the bundle database. The site draws its own build. [Open it yourself](https://d71lsc3tuq15d.cloudfront.net): unless you are the first visitor since the last change, you will get the cached version in about 0.2 seconds, which is the point.
 
 ![A three.js scene of 256 boxes, one per module of the bundle, with a note saying the page was built on first visit: 388 modules compiled on Lambda in 42 requests, built in 2,251 ms](/img/posts/sqlite-javascript-bundles/serve-first-visit.png)
 
