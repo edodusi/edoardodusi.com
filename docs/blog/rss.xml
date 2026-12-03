@@ -5,8 +5,16 @@
   <link>https://edoardodusi.com/blog</link>
   <description>Articles, thoughts, and updates from Edoardo Dusi</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 16 Nov 2026 16:01:38 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 10:28:05 GMT</lastBuildDate>
   <atom:link href="https://edoardodusi.com/blog/rss.xml" rel="self" type="application/rss+xml" />
+  
+    <item>
+      <title><![CDATA[SQLite for JavaScript bundles, plus a distributed version on Lambda]]></title>
+      <link>https://edoardodusi.com/blog/2026/sqlite-javascript-bundles.html</link>
+      <description><![CDATA[What if a JavaScript bundle were a SQLite database? I tested a vibe-coded prototype with Kiro Crew, rebuilt it until it matched esbuild, then spread the build across AWS Lambda and made a website that bundles itself on the first visit.]]></description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://edoardodusi.com/blog/2026/sqlite-javascript-bundles.html</guid>
+    </item>
   
     <item>
       <title><![CDATA[LLMs are compressors. So I chatted with gzip]]></title>
