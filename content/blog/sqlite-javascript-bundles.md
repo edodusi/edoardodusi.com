@@ -1,8 +1,8 @@
 ---
 title: "SQLite for JavaScript bundles, plus a distributed version on Lambda"
-date: "2026-11-04"
+date: "2026-12-03"
 tags: ["JavaScript", "SQLite", "Bundlers", "AWS Lambda"]
-draft: true
+draft: false
 excerpt: "What if a JavaScript bundle were a SQLite database? I tested a vibe-coded prototype with Kiro Crew, rebuilt it until it matched esbuild, then spread the build across AWS Lambda and made a website that bundles itself on the first visit."
 ---
 
@@ -68,8 +68,8 @@ Think of the bundle as an executable that kept its build notes. A native binary 
 Because the bundle is a plain SQLite file, the tools you would build for a bundler already exist. `ldd` is a view:
 
 ```sh
-# ./demos/hello
-rowpack build index.js -o hello.sqlite
+# ./ (the rowpack repo root, after npm install)
+npx rowpack build demos/hello/index.js -o hello.sqlite
 sqlite3 -box hello.sqlite "SELECT importer, specifier, resolves_to FROM ldd"
 ```
 
@@ -152,7 +152,7 @@ All numbers are medians on an Apple M5 Pro, Node 26, esbuild 0.28 and Chrome 156
 
 The static output lands within a few percent of esbuild on size and startup. esbuild still builds about twice as fast, which is fair: it is a production tool written in Go, and rowpack is a toy written in JavaScript that talks to SQLite. The SQL engine adds 30 to 40 ms, and about half of that is booting 688 KB of SQLite before the first module is linked.
 
-For scale, the prototype took 1.6 seconds to build TodoMVC on my desktop and 2.4 to 2.8 seconds for lodash-es on the laptop, with no tree-shaking and an 8 MB database.
+For scale, the prototype took 0.17 seconds to build TodoMVC and 2.4 to 2.8 seconds for lodash-es on the same laptop, with no tree-shaking and an 8 MB database.
 
 ## distcc for JavaScript
 
