@@ -3,6 +3,7 @@
 > Senior Developer Advocate at AWS, speaker, and blogger writing about the web, cloud, AI, coding and the developer ecosystem.
 
 ## Blog Posts
+- [2026: the year I was born as a dad](https://edoardodusi.com/blog/2026/2026-born-as-a-dad.html): A new daughter, a new job, a podcast that said goodbye and came back. My 2026, personal and professional.
 - [SQLite for JavaScript bundles, plus a distributed version on Lambda](https://edoardodusi.com/blog/2026/sqlite-javascript-bundles.html): What if a JavaScript bundle were a SQLite database? I tested a vibe-coded prototype with Kiro Crew, rebuilt it until it matched esbuild, then spread the build across AWS Lambda and made a website that bundles itself on the first visit.
 - [LLMs are compressors. So I chatted with gzip](https://edoardodusi.com/blog/2026/gzip-chat.html): I chatted with gzip, for real. It answers questions about me with zero learned weights, and it says “i don’t know” when a question surprises it too much. To see how that is possible, we need to understand why compressing and predicting are the same job.
 - [Is stateless MCP just REST? I ran 180 tests to find out](https://edoardodusi.com/blog/2026/mcp-vs-rest-measured.html): The July 2026 MCP spec dropped sessions, and the internet decided the argument was over. I exposed one backend as both a stateless MCP server and a plain REST API, gave both to the same agent, and recorded what actually changed.

@@ -5,8 +5,16 @@
   <link>https://edoardodusi.com/blog</link>
   <description>Articles, thoughts, and updates from Edoardo Dusi</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 03 Dec 2026 10:28:05 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 15:09:29 GMT</lastBuildDate>
   <atom:link href="https://edoardodusi.com/blog/rss.xml" rel="self" type="application/rss+xml" />
+  
+    <item>
+      <title><![CDATA[2026: the year I was born as a dad]]></title>
+      <link>https://edoardodusi.com/blog/2026/2026-born-as-a-dad.html</link>
+      <description><![CDATA[A new daughter, a new job, a podcast that said goodbye and came back. My 2026, personal and professional.]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://edoardodusi.com/blog/2026/2026-born-as-a-dad.html</guid>
+    </item>
   
     <item>
       <title><![CDATA[SQLite for JavaScript bundles, plus a distributed version on Lambda]]></title>
