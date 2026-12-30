@@ -97,7 +97,7 @@ async function build() {
     const titleSize = title.length <= 36 ? 92 : title.length <= 60 ? 78 : title.length <= 90 ? 64 : 54;
     const markupString = `
       <div style="display: flex; width: 1200px; height: 630px; background-color: #0a1543; font-family: 'Inter'; position: relative;">
-        <div style="display: flex; flex-direction: column; width: 820px; height: 616px; padding: 60px 0 52px 72px;">
+        <div style="display: flex; flex-direction: column; width: 748px; height: 504px; padding: 60px 0 52px 72px;">
           <div style="display: flex; font-family: 'Roboto Mono'; font-size: 26px; color: #ffd500;">${escapeHtml(topline)}</div>
           <div style="display: flex; flex-grow: 1; align-items: center;">
             <div style="display: flex; font-family: 'Anton'; font-size: ${titleSize}px; line-height: 1.08; color: #ffffff;">${escapeHtml(title)}</div>
@@ -105,7 +105,7 @@ async function build() {
           <div style="display: flex; font-family: 'Roboto Mono'; font-size: 24px; color: #aab3d6;">${escapeHtml(meta)}</div>
         </div>
         <div style="display: flex; position: absolute; left: 870px; top: 96px; width: 270px; height: 270px; background-color: #ffd500;"></div>
-        <img src="data:image/jpeg;base64,${avatarBase64}" style="position: absolute; left: 854px; top: 80px; width: 270px; height: 270px; border: 6px solid #0a1543;" />
+        <img src="data:image/jpeg;base64,${avatarBase64}" style="position: absolute; left: 854px; top: 80px; width: 258px; height: 258px; border: 6px solid #0a1543;" />
         <div style="display: flex; flex-direction: column; position: absolute; left: 854px; top: 398px; width: 290px;">
           <div style="display: flex; font-size: 30px; color: #ffffff;">Edoardo Dusi</div>
           <div style="display: flex; font-family: 'Roboto Mono'; font-size: 19px; color: #aab3d6; margin-top: 6px;">Senior Developer Advocate</div>
