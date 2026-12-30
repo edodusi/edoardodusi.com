@@ -33,7 +33,7 @@
     <p><strong>Article counts.</strong> When you finish an article, the app sends the article&#39;s identifier, the platform (Android) and the time. The record has no identifier of you or your phone.</p>
     <p><strong>Questions to the AI.</strong> When you ask about an article, the app sends your question and a random identifier created when the app is installed. Google&#39;s Vertex AI service writes the answer. We don&#39;t store the text of the question or the answer, unless you report it. We store how many questions that identifier asked on each article and when the last one was, to apply the limit of 10. Please don&#39;t put personal information in questions.</p>
     <p><strong>Reports about AI texts.</strong> If you report an AI text, the app sends what kind it is (answer, summary or translation), the article&#39;s identifier, the reason you pick from a list, the app version and the day. For a translation it adds the language. For an answer it adds your question and the answer, so if you wrote personal details in the question, they are in the report. We don&#39;t save your name or your phone&#39;s identifier with the report. Reports are not fully anonymous: our database also records when each one was created. We use reports to find and correct bad or offensive AI texts. We receive an alert on Telegram with the article, the kind of text, its language, the reason and the report&#39;s number, never the question or the answer. Nothing is sent unless you report.</p>
-    <p><strong>Notifications.</strong> If you allow them, we store a push token, the platform, your phone&#39;s model and the registration dates, to send you the daily notification. Expo and Google Firebase Cloud Messaging deliver it. If you turn notifications off in the app, we delete the token and the data stored with it. If your phone can no longer be reached, for example because you uninstalled the app, we mark the token as inactive and stop using it.</p>
+    <p><strong>Notifications.</strong> If you allow them, we store a push token, the platform, your phone&#39;s model and the registration dates, to send you the daily notification. Expo and Google Firebase Cloud Messaging deliver it. If you turn notifications off in the app, we delete the token and the data stored with it. If your phone can no longer be reached, for example because you uninstalled the app, we mark the token as inactive, stop using it and delete it after 30 days.</p>
     <p><strong>Crash reports and diagnostics.</strong> Google Firebase Crashlytics receives crash and error details, phone model, Android and app version, basic session information and random installation identifiers. We use them to find and fix problems.</p>
     <p><strong>Technical requests.</strong> Like any online service, our servers receive your IP address with each request. We use it to limit abuse, storing for this only a coded form of it (a hash), and it can appear in our security logs. We don&#39;t use it to work out where you are.</p>
     <p><strong>App updates.</strong> The app asks Expo whether an update is available. The request includes the operating system, the app version and a random token.</p>
@@ -59,9 +59,11 @@
     <ul>
     <li>Crash reports: 90 days.</li>
     <li>Server logs: 30 days.</li>
-    <li>Reports about AI texts: 180 days, then an automatic job deletes them within a day.</li>
-    <li>Notification tokens: until you turn notifications off in the app. Tokens marked as inactive have no automatic deletion: they stay until we remove them, or until you ask us to.</li>
-    <li>Question counts, and the coded IP addresses used to limit abuse: no automatic deletion. They stay until they are no longer needed.</li>
+    <li>Reports about AI texts: 180 days.</li>
+    <li>Notification tokens: until you turn notifications off in the app. Tokens marked as inactive: 30 days.</li>
+    <li>Question counts: 30 days after the last question about that article.</li>
+    <li>Coded IP addresses used to limit abuse: until the limit expires, at most one hour.</li>
+    <li>Reports, inactive tokens, question counts and coded IP addresses are deleted by a job that runs every night, so they can stay up to a day longer.</li>
     <li>Article counts: with no time limit, because they are not linked to you.</li>
     </ul>
     <h2>Security</h2>
