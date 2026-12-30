@@ -69,7 +69,7 @@ docs/                    # GitHub Pages root (served at edoardodusi.com)
    draft: true                 # skipped by the build; preview with `npm run preview`
    ```
 
-3. Push to `master`. The build runs on CI and publishes the post.
+3. Push to `main`. The build runs on CI and publishes the post.
 
 Notes:
 
@@ -105,7 +105,7 @@ used by the OG image renderer and caches them in the repository root.
 
 ### Continuous build
 
-`.github/workflows/build-blog.yml` runs on every push to `master` that touches
+`.github/workflows/build-blog.yml` runs on every push to `main` that touches
 `content/**`, `templates/**`, `build.js`, or `package*.json`. It installs
 dependencies, runs `npm run build`, and commits the regenerated `docs/` folder
 with the message `chore: auto-build blog`. Running the build locally is only
@@ -130,8 +130,8 @@ To preview a new post, run `npm run build` first.
 
 ## Deployment
 
-Hosted on **GitHub Pages** from the `docs/` folder on the `master` branch.
-Pushing to `master` publishes automatically; the custom domain is set via
+Hosted on **GitHub Pages** from the `docs/` folder on the `main` branch.
+Pushing to `main` publishes automatically; the custom domain is set via
 `docs/CNAME`.
 
 ## Updating the home page
