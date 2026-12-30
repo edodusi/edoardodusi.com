@@ -1,7 +1,7 @@
 {
   "name": "edoardodusi.com",
   "version": "1.0.0",
-  "description": "Source for [edoardodusi.com](https://edoardodusi.com) — the personal site of Edoardo Dusi: DevRel Team Manager at Storyblok, podcaster, conference speaker, and writer based in Bologna, Italy.",
+  "description": "Source for [edoardodusi.com](https://edoardodusi.com) — the personal site of Edoardo Dusi: Senior Developer Advocate at AWS, podcaster, conference speaker, and writer based in Bologna, Italy.",
   "main": "index.js",
   "directories": {
     "doc": "docs"
@@ -17,7 +17,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "Apache-2.0",
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/edodusi/edoardodusi.com/issues"
@@ -25,8 +25,8 @@
   "homepage": "https://github.com/edodusi/edoardodusi.com#readme",
   "devDependencies": {
     "front-matter": "^4.0.2",
-    "highlight.js": "^11.11.1",
-    "marked": "^18.0.7",
+    "highlight.js": "^11.13.0",
+    "marked": "^18.4.5",
     "marked-highlight": "^2.2.4"
   },
   "dependencies": {
