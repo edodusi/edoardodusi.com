@@ -23,13 +23,15 @@ docs/                    # GitHub Pages root (served at edoardodusi.com)
 ├── index.html           # hand-written home page: Work, Podcast, Speaking, Writing, ...
 ├── main.css             # styles for the home page
 ├── main.js              # theme toggle + scroll reveal
-├── style.css            # styles for the CodeRoutine subpages
 ├── img/edo-avatar*.jpg  # illustrated avatar: speaker kit, OG cards, author card
+├── img/posts/<slug>/    # post images, added by hand
+├── fonts/               # self-hosted site web fonts (Anton, Literata)
 ├── og.png               # generated - social preview for the home page
 ├── robots.txt
 ├── CNAME                # custom domain mapping
 ├── speaker/index.html   # hand-written speaker kit: bios, talks, photos, A/V
-├── coderoutine/         # CodeRoutine app landing + privacy policy
+├── coderoutine/         # CodeRoutine app landing + privacy policy, with its
+│                        # own style.css, fonts and favicon
 ├── syntax.css           # generated — highlight.js Dracula theme
 ├── sitemap.xml          # generated
 ├── llms.txt             # generated — index for AI crawlers
@@ -126,7 +128,7 @@ python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-To preview a new post, run `npm run build` first.
+To preview a new post, use `npm run preview`.
 
 ## Deployment
 
