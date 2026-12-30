@@ -4,185 +4,82 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy - CodeRoutine</title>
-  <link rel="stylesheet" href="../style.css?v3">
-  <link rel="icon" type="image/jpeg" href="https://pbs.twimg.com/profile_images/2562656672/os1isss5y1dfc36u6aiy_normal.jpeg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <link rel="stylesheet" href="../style.css?v4">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 </head>
 <body>
-  <div class="professional-container">
-    <a href="../" class="back-link">← Back to CodeRoutine</a>
-
-    <h1>Privacy Policy</h1>
-
-    <div class="app-info">
-      <p><strong>Last updated:</strong> August 2025</p>
-      <p><strong>Effective date:</strong> August 2025</p>
-      <p>This Privacy Policy describes how CodeRoutine ("we", "our", or "us") handles your information when you use our mobile application. We are committed to protecting your privacy and being transparent about our data practices.</p>
+  <header class="bar">
+    <nav class="wrap" aria-label="Site">
+      <a class="cd" href="../" aria-label="Back to CodeRoutine">cd ..</a>
+      <span class="path" aria-hidden="true">~/coderoutine/privacy</span>
+    </nav>
+  </header>
+  <main class="wrap doc">
+    <h1>CodeRoutine Privacy <span class="end">Policy<span class="cursor" aria-hidden="true"></span></span></h1>
+    <p class="updated">Last updated: December 30, 2026</p>
+    <p>This policy covers the CodeRoutine app for Android (com.edodusi.coderoutine). The developer and data controller is Edoardo Dusi, Italy. For anything about privacy, write to <a href="mailto:coderoutine@edoardodusi.com">coderoutine@edoardodusi.com</a>.</p>
+    <h2>In short</h2>
+    <ul>
+    <li>No account, no ads, no advertising identifiers. We don&#39;t sell data or build profiles.</li>
+    <li>What you read, your notes, saved articles, streak, RSS sources and settings stay on your phone.</li>
+    <li>Some technical data does leave it: a notification token if you turn notifications on, crash reports, anonymous counts of the articles read, the questions you ask the AI, and the AI texts you choose to report.</li>
+    <li>To show you articles and RSS posts, your phone contacts the sites that publish them, as a browser does.</li>
+    </ul>
+    <h2>What stays on your phone</h2>
+    <p>Reading history, streak and statistics, notes, saved articles, backlog, RSS sources, posts and rules, search words, translations and settings. We don&#39;t receive them. You can clear them in Settings, or by uninstalling the app. If backup is on in your Android settings, Google may keep a copy of the app&#39;s data in your own Google account.</p>
+    <h2>What we receive</h2>
+    <p><strong>Article counts.</strong> When you finish an article, the app sends the article&#39;s identifier, the platform (Android) and the time. The record has no identifier of you or your phone.</p>
+    <p><strong>Questions to the AI.</strong> When you ask about an article, the app sends your question and a random identifier created when the app is installed. Google&#39;s Vertex AI service writes the answer. We don&#39;t store the text of the question or the answer, unless you report it. We store how many questions that identifier asked on each article and when the last one was, to apply the limit of 10. Please don&#39;t put personal information in questions.</p>
+    <p><strong>Reports about AI texts.</strong> If you report an AI text, the app sends what kind it is (answer, summary or translation), the article&#39;s identifier, the reason you pick from a list, the app version and the day. For a translation it adds the language. For an answer it adds your question and the answer, so if you wrote personal details in the question, they are in the report. We don&#39;t save your name or your phone&#39;s identifier with the report. Reports are not fully anonymous: our database also records when each one was created. We use reports to find and correct bad or offensive AI texts. We receive an alert on Telegram with the article, the kind of text, its language, the reason and the report&#39;s number, never the question or the answer. Nothing is sent unless you report.</p>
+    <p><strong>Notifications.</strong> If you allow them, we store a push token, the platform, your phone&#39;s model and the registration dates, to send you the daily notification. Expo and Google Firebase Cloud Messaging deliver it. If you turn notifications off in the app, we delete the token and the data stored with it. If your phone can no longer be reached, for example because you uninstalled the app, we mark the token as inactive, stop using it and delete it after 30 days.</p>
+    <p><strong>Crash reports and diagnostics.</strong> Google Firebase Crashlytics receives crash and error details, phone model, Android and app version, basic session information and random installation identifiers. We use them to find and fix problems.</p>
+    <p><strong>Technical requests.</strong> Like any online service, our servers receive your IP address with each request. We use it to limit abuse, storing for this only a coded form of it (a hash), and it can appear in our security logs. We don&#39;t use it to work out where you are.</p>
+    <p><strong>App updates.</strong> The app asks Expo whether an update is available. The request includes the operating system, the app version and a random token.</p>
+    <h2>Sites your phone contacts directly</h2>
+    <p>The daily article, RSS feeds, site icons, pictures and article previews are downloaded by your phone from the sites that publish them. The same goes for public posts and replies on Mastodon, Bluesky and Threads. Posts from Threads are read through mastodon.social. Some pictures and previews are downloaded shortly before you reach them.</p>
+    <p>Those sites receive your IP address and ordinary technical information about the request. They can tell which page, feed or picture was requested. We don&#39;t add your name, an account or the app&#39;s identifier to these requests, and we don&#39;t receive the list of sources you follow. Each site handles the data under its own privacy policy. The same is true when you open a link in your browser or another app.</p>
+    <h2>Features that work on your phone</h2>
+    <p>Translations of articles and RSS posts, short summaries of RSS posts and reading posts aloud run on your phone. The text is not sent to us, Google or Mozilla. Language files are downloaded from Google or from Mozilla&#39;s public storage, which receive your IP address.</p>
+    <p>Language recognition, translation with Google&#39;s engine and on-phone summaries use Google ML Kit. ML Kit sends Google data on performance and use: device and app information, identifiers of the installation or device, the languages involved, the size of the text, timings and errors. It does not send the text. See <a href="https://developers.google.com/ml-kit/terms">ML Kit terms and privacy</a>.</p>
+    <h2>Who processes data for us</h2>
+    <ul>
+    <li>Google (Google Cloud, Firebase, Vertex AI, ML Kit): <a href="https://policies.google.com/privacy">privacy policy</a></li>
+    <li>Expo (notifications and app updates): <a href="https://expo.dev/privacy">privacy policy</a></li>
+    </ul>
+    <p>These companies may process data outside the European Union, including in the United States, with the safeguards described in their terms. We don&#39;t share your data with anyone else, unless the law requires it.</p>
+    <h2>Why we may use this data</h2>
+    <ul>
+    <li>To provide what you ask for: answers from the AI and notifications.</li>
+    <li>For our legitimate interest in keeping the app working and secure: crash reports, article counts, reports about AI texts and abuse limits.</li>
+    </ul>
+    <p>Notifications need your permission, which you can withdraw at any time.</p>
+    <h2>How long we keep it</h2>
+    <ul>
+    <li>Crash reports: 90 days.</li>
+    <li>Server logs: 30 days.</li>
+    <li>Reports about AI texts: 180 days.</li>
+    <li>Notification tokens: until you turn notifications off in the app. Tokens marked as inactive: 30 days.</li>
+    <li>Question counts: 30 days after the last question about that article.</li>
+    <li>Coded IP addresses used to limit abuse: until the limit expires, at most one hour.</li>
+    <li>Reports, inactive tokens, question counts and coded IP addresses are deleted by a job that runs every night, so they can stay up to a day longer.</li>
+    <li>Article counts: with no time limit, because they are not linked to you.</li>
+    </ul>
+    <h2>Security</h2>
+    <p>Data travels encrypted (HTTPS), and access to our servers is restricted.</p>
+    <h2>Your rights</h2>
+    <p>You can ask for access to your data, its correction or deletion, or object to its use, by writing to <a href="mailto:coderoutine@edoardodusi.com">coderoutine@edoardodusi.com</a>. Since there is no account, include the device ID shown in Settings under diagnostics: it is how we find the question counts. For notifications, tell us the phone model and roughly when you turned them on. We reply within one month. You can also complain to your data protection authority; in Italy, the <a href="https://www.garanteprivacy.it">Garante per la protezione dei dati personali</a>.</p>
+    <h2>Age</h2>
+    <p>CodeRoutine is for people aged 18 and over. We don&#39;t knowingly collect data from minors. If you think a minor has sent us data, write to us and we will delete it.</p>
+    <h2>Changes</h2>
+    <p>We will publish any change on this page and update the date at the top. We will tell you in the app about important changes.</p>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>&copy; 2026 Edoardo Dusi. All rights reserved.</p>
+      <p>CodeRoutine - Building better developers, one article at a time</p>
     </div>
-
-    <h2>🔐 Our Privacy-First Approach</h2>
-    <div class="contact-info">
-      <p><strong>CodeRoutine is designed with privacy as a core principle:</strong></p>
-      <ul>
-        <li>We <strong>do not collect</strong> personal user data</li>
-        <li>Your reading history, preferences, and navigation remain <strong>entirely on your device</strong></li>
-        <li>We <strong>do not use analytics</strong> or behavioral tracking</li>
-        <li>No user accounts, emails, or personal information required</li>
-      </ul>
-    </div>
-
-    <h2>📱 Data Storage and Processing</h2>
-
-    <h3>Local Data Only</h3>
-    <p>All of your personal data is stored locally on your device and never transmitted to our servers:</p>
-    <ul>
-      <li><strong>Reading History:</strong> Which articles you've read and when</li>
-      <li><strong>Progress Tracking:</strong> Your reading streaks and statistics</li>
-      <li><strong>Favorites:</strong> Articles you've bookmarked</li>
-      <li><strong>App Preferences:</strong> Theme settings, language choices, and app configuration</li>
-      <li><strong>Navigation History:</strong> Your app usage patterns and screen visits</li>
-    </ul>
-    <p>This data never leaves your device and is not accessible to us or any third parties.</p>
-
-    <h3>What We Don't Collect</h3>
-    <p>CodeRoutine explicitly does <strong>not</strong> collect:</p>
-    <ul>
-      <li>Personal identifying information (name, email, phone number)</li>
-      <li>User behavior analytics or tracking data</li>
-      <li>Reading preferences or article interactions</li>
-      <li>Device identifiers for tracking purposes</li>
-      <li>Location data</li>
-      <li>Social media profiles or contacts</li>
-    </ul>
-
-    <h2>🐛 Crash Reporting</h2>
-    <p>To improve app stability and fix bugs, we may collect:</p>
-    <ul>
-      <li><strong>Crash Logs:</strong> Technical information when the app crashes</li>
-      <li><strong>Device Information:</strong> Device model, OS version, and app version (for debugging)</li>
-      <li><strong>Error Reports:</strong> Technical error details to help us fix issues</li>
-    </ul>
-    <p><strong>Important:</strong> Crash logs are completely anonymous and are not tied to any specific user. They contain only technical information necessary for debugging and contain no personal data or reading history.</p>
-
-    <h2>☁️ Google Cloud Services</h2>
-    <p>CodeRoutine uses Google Cloud Functions (hosted in the Europe region) to:</p>
-    <ul>
-      <li>Fetch and curate daily articles</li>
-      <li>Generate AI-powered summaries and translations</li>
-      <li>Serve app content and updates</li>
-    </ul>
-
-    <h3>Google Cloud Functions Data Processing</h3>
-    <p>When using Google Cloud Functions:</p>
-    <ul>
-      <li><strong>Location:</strong> All data processing occurs within Google's European data centers</li>
-      <li><strong>Temporary Processing:</strong> Request data is processed temporarily to generate responses</li>
-      <li><strong>No Persistent Storage:</strong> We do not store your requests or personal data on Google Cloud</li>
-      <li><strong>GDPR Compliance:</strong> All processing complies with European data protection regulations</li>
-      <li><strong>Google's Terms:</strong> Subject to Google Cloud's data processing terms and security measures</li>
-    </ul>
-
-    <p>For more information about Google Cloud's privacy practices, please visit <a href="https://cloud.google.com/privacy" target="_blank">Google Cloud Privacy Policy</a>.</p>
-
-    <h2>🌍 GDPR and European Users</h2>
-    <p>As our services use Google Cloud Functions in the European region, we comply with the General Data Protection Regulation (GDPR):</p>
-    <ul>
-      <li><strong>Lawful Basis:</strong> Processing based on legitimate interest for app functionality</li>
-      <li><strong>Data Minimization:</strong> We collect only what's absolutely necessary (crash logs)</li>
-      <li><strong>Right to Information:</strong> This policy provides transparent information about our practices</li>
-      <li><strong>Data Security:</strong> Appropriate technical measures protect any data we process</li>
-      <li><strong>No Profiling:</strong> We do not engage in automated decision-making or profiling</li>
-    </ul>
-
-    <h2>🛡️ Data Security</h2>
-    <p>We implement appropriate security measures:</p>
-    <ul>
-      <li><strong>Encryption:</strong> All communications between the app and our services use HTTPS encryption</li>
-      <li><strong>Secure Infrastructure:</strong> Google Cloud's enterprise-grade security for our backend</li>
-      <li><strong>No Data Breach Risk:</strong> Since we don't store personal data, there's minimal risk to your privacy</li>
-      <li><strong>Regular Updates:</strong> App security updates to address potential vulnerabilities</li>
-    </ul>
-
-    <h2>🔄 Data Retention</h2>
-    <ul>
-      <li><strong>Local Data:</strong> Stored on your device until you delete the app or clear app data</li>
-      <li><strong>Crash Logs:</strong> Retained for up to 90 days for debugging purposes, then automatically deleted</li>
-      <li><strong>Server Logs:</strong> Temporary request logs are deleted within 24 hours</li>
-    </ul>
-
-    <h2>👶 Children's Privacy</h2>
-    <p>CodeRoutine is not directed to children under 13. We do not knowingly collect personal information from children under 13. The app is designed for developers and technology professionals.</p>
-
-    <h2>📧 Third-Party Services</h2>
-    <p>CodeRoutine integrates with the following third-party services:</p>
-    <ul>
-      <li><strong>Google Cloud Functions:</strong> Backend API and content processing (Europe region)</li>
-      <li><strong>OpenAI API:</strong> AI-powered summaries and translations</li>
-      <li><strong>Article Sources:</strong> We fetch articles from various tech publications</li>
-    </ul>
-    <p>These services have their own privacy policies. We recommend reviewing them, though note that we do not share your personal data with these services.</p>
-
-    <h2>🔄 Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time to reflect changes in our practices or for legal compliance. We will:</p>
-    <ul>
-      <li>Post the updated policy in the app and on this website</li>
-      <li>Update the "Last updated" date at the top of this policy</li>
-      <li>Notify users of material changes through the app</li>
-    </ul>
-    <p>Your continued use of the app after changes constitute acceptance of the updated policy.</p>
-
-    <h2>📞 Contact Us</h2>
-    <div class="contact-info">
-      <p>If you have any questions about this Privacy Policy or our privacy practices, please contact us through:</p>
-      <ul>
-        <li><strong>GitHub:</strong> <a href="https://github.com/edodusi" target="_blank">github.com/edodusi</a> - Create an issue or discussion</li>
-        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/edoardodusi/" target="_blank">linkedin.com/in/edoardodusi</a> - Professional inquiries</li>
-        <li><strong>Mastodon:</strong> <a href="https://hachyderm.io/@edodusi" target="_blank">mastodon.social/@edodusi</a> - Quick questions</li>
-        <li><strong>Email:</strong> <a href="mailto:coderoutine@edoardodusi.com">coderoutine@edoardodusi.com</a> - General inquiries</li>
-      </ul>
-      <p>We are committed to addressing any privacy concerns you may have promptly and transparently.</p>
-    </div>
-
-    <h2>⚖️ Legal Basis for Processing</h2>
-    <p>Under GDPR, our legal basis for processing the minimal data we collect is:</p>
-    <ul>
-      <li><strong>Legitimate Interest:</strong> Crash reporting to maintain app functionality and security</li>
-      <li><strong>Contract Performance:</strong> Providing the core app functionality you've requested</li>
-    </ul>
-
-    <h2>🌐 International Data Transfers</h2>
-    <p>Any data processing that occurs outside your device happens within:</p>
-    <ul>
-      <li><strong>European Union:</strong> Google Cloud Functions operate in EU data centers</li>
-      <li><strong>Adequate Protection:</strong> All transfers comply with GDPR adequacy decisions</li>
-      <li><strong>Standard Contractual Clauses:</strong> Where applicable, appropriate safeguards are in place</li>
-    </ul>
-
-    <h2>✅ Your Rights</h2>
-    <p>Since we don't collect personal data, traditional data subject rights don't apply. However:</p>
-    <ul>
-      <li><strong>Transparency:</strong> This policy provides complete transparency about our practices</li>
-      <li><strong>Local Control:</strong> You have full control over all data on your device</li>
-      <li><strong>Deletion:</strong> Simply delete the app to remove all local data</li>
-      <li><strong>Access:</strong> All your data is always accessible within the app</li>
-    </ul>
-
-    <h2>🤝 Consent</h2>
-    <p>By using CodeRoutine, you acknowledge that:</p>
-    <ul>
-      <li>You understand this privacy policy</li>
-      <li>You consent to the minimal crash reporting described above</li>
-      <li>You understand that your personal data stays on your device</li>
-      <li>You agree to the processing described in this policy</li>
-    </ul>
-    <p>If you do not agree with this policy, please do not use our app.</p>
-
-    <footer style="margin-top: 60px; padding-top: 30px; border-top: 2px solid #e2e8f0; text-align: center; color: #718096;">
-      <p>&copy; 2025 Edoardo Dusi. All rights reserved.</p>
-      <p style="margin-top: 10px; font-size: 0.9rem;">CodeRoutine - Building better developers, one article at a time</p>
-    </footer>
-  </div>
+  </footer>
 </body>
 </html>
