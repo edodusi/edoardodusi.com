@@ -31,7 +31,7 @@
   },
   "dependencies": {
     "@resvg/resvg-js": "^2.6.2",
-    "satori": "^0.33.5",
+    "satori": "^0.67.2",
     "satori-html": "^0.3.2"
   }
 }
