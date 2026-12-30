@@ -3,157 +3,82 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CodeRoutine - Daily Coding Articles App</title>
-  <link rel="stylesheet" href="style.css?v3">
-  <link rel="icon" type="image/jpeg" href="https://pbs.twimg.com/profile_images/2562656672/os1isss5y1dfc36u6aiy_normal.jpeg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>CodeRoutine: Daily Dev Reading</title>
+  <meta name="description" content="One hand-picked technical article a day for developers, plus your own RSS reader">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <link rel="stylesheet" href="style.css?v4">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body>
-  <div class="professional-container">
-    <a href="../" class="back-link">← Back to Home</a>
-
-    <h1>CodeRoutine</h1>
-
-    <div class="beta-notice">
-      <h2>🚀 Beta Release - Android Only</h2>
-      <p><strong>CodeRoutine is currently in beta testing and is only available on Android devices.</strong></p>
-      <p>iOS support is coming soon! We're working hard to bring the same amazing experience to iPhone and iPad users.</p>
+  <header class="bar">
+    <nav class="wrap" aria-label="Site">
+      <a class="cd" href="../" aria-label="Back to home">cd ..</a>
+      <span class="path" aria-hidden="true">~/coderoutine</span>
+      <a class="act" href="privacy/">privacy</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <p class="meta"><span>Android</span><span>No ads</span><span><b>No account</b></span></p>
+    <h1><span class="end">CodeRoutine<span class="cursor" aria-hidden="true"></span></span></h1>
+    <p class="source">Daily Dev Reading</p>
+    <p class="lead">One hand-picked technical article a day for developers, plus your own RSS reader</p>
+    <div class="panel">
+      <p class="term" aria-hidden="true"><i>$</i>open today</p>
+      <p class="term alert">One good technical article a day. Read it to the end and today's routine is done.</p>
+      <p>CodeRoutine is for professional developers who want to keep learning without another endless feed. Every day you get one article, picked by hand. You read it inside the app, in a clean page made for long texts and code.</p>
+      <a class="cmd" href="https://play.google.com/store/apps/details?id=com.edodusi.coderoutine">get it on Google Play <span class="dots" aria-hidden="true"></span></a>
     </div>
-
-    <div class="app-info">
-      <h2>📱 Build Your Daily Coding Routine</h2>
-      <p><em>One curated technical article every day to level up your development skills</em></p>
-      <p>CodeRoutine helps developers build consistent learning habits through <strong>one carefully curated technical article every day</strong>. No overwhelm, no endless feeds - just focused, quality content to grow your coding skills systematically.</p>
-    </div>
-
-    <h2>🎯 Why CodeRoutine?</h2>
-    <div class="feature-grid">
-      <div class="feature-card">
-        <span class="feature-icon">🕐</span>
-        <h3>One Article Daily</h3>
-        <p>Prevents information overload while building sustainable learning habits</p>
-      </div>
-      <div class="feature-card">
-        <span class="feature-icon">⚡</span>
-        <h3>Smart AI Summaries</h3>
-        <p>Get the key insights when you're short on time with intelligent summaries</p>
-      </div>
-      <div class="feature-card">
-        <span class="feature-icon">🌍</span>
-        <h3>Multi-Language Support</h3>
-        <p>Read in English, Italian, Spanish, German, or French</p>
-      </div>
-      <div class="feature-card">
-        <span class="feature-icon">📊</span>
-        <h3>Progress Tracking</h3>
-        <p>Visual progress bars and reading streak analytics</p>
-      </div>
-      <div class="feature-card">
-        <span class="feature-icon">❤️</span>
-        <h3>Curated Quality</h3>
-        <p>Hand-picked articles from top tech sources</p>
-      </div>
-      <div class="feature-card">
-        <span class="feature-icon">🌙</span>
-        <h3>Comfortable Reading</h3>
-        <p>Dark/light themes for any environment</p>
-      </div>
-    </div>
-
-    <h2>✨ Key Features</h2>
-
-    <h3>📖 Smart Reading Experience</h3>
-    <ul>
-      <li><strong>Daily Curated Articles:</strong> One high-quality technical article delivered daily</li>
-      <li><strong>AI-Powered Summaries:</strong> Generate intelligent summaries when you're short on time</li>
-      <li><strong>Multi-Language Translation:</strong> Read summaries in Italian 🇮🇹, Spanish 🇪🇸, German 🇩🇪, or French 🇫🇷</li>
-      <li><strong>Adjustable Reading:</strong> Customize font sizes and reading preferences</li>
-      <li><strong>Distraction-Free:</strong> Clean, focused interface for optimal learning</li>
-    </ul>
-
-    <h3>🏆 Progress & Analytics</h3>
-    <ul>
-      <li><strong>Reading Streaks:</strong> Track your daily learning consistency</li>
-      <li><strong>Progress Visualization:</strong> Real-time reading progress with visual indicators</li>
-      <li><strong>Tag-Based Analytics:</strong> Earn expertise points across different technology topics</li>
-      <li><strong>Reading History:</strong> Complete history of your learning journey</li>
-      <li><strong>Immutable Records:</strong> Once read, your progress is permanently saved</li>
-    </ul>
-
-    <h3>⭐ Organization & Favorites</h3>
-    <ul>
-      <li><strong>Smart Favorites:</strong> Save articles you want to revisit</li>
-      <li><strong>Categorized Content:</strong> Articles tagged by technology, framework, and topic</li>
-      <li><strong>Quick Access:</strong> Easy navigation between current and past articles</li>
-      <li><strong>Share Articles:</strong> Share interesting reads with your team</li>
-    </ul>
-
-    <h2>🚀 How It Works</h2>
-    <ol>
-      <li><strong>📚 Daily Routine:</strong> Open CodeRoutine to discover today's coding article</li>
-      <li><strong>⚡ Choose Your Mode:</strong> Read the full article or generate an AI summary</li>
-      <li><strong>🌍 Your Language:</strong> Translate summaries to your preferred language</li>
-      <li><strong>📊 Track Progress:</strong> Build your reading streak and earn topic expertise</li>
-      <li><strong>⭐ Save Favorites:</strong> Bookmark articles for future reference</li>
-    </ol>
-
-    <div class="app-info">
-      <h3>⏰ 24-Hour Article Cycle</h3>
-      <p>Each article is available for 24 hours. After that, it expires and can no longer be marked as "read" (though you can still open it in your browser). This creates gentle urgency and helps maintain your daily routine.</p>
-    </div>
-
-    <h2>🏗️ Technical Stack</h2>
-    <ul>
-      <li><strong>React Native + Expo:</strong> Cross-platform mobile development</li>
-      <li><strong>TypeScript:</strong> Type-safe development experience</li>
-      <li><strong>Google Cloud Functions:</strong> Serverless backend API</li>
-      <li><strong>Firebase:</strong> Analytics and crash reporting</li>
-      <li><strong>AI Integration:</strong> OpenAI-powered summaries and translations</li>
-      <li><strong>AsyncStorage:</strong> Local data persistence</li>
-      <li><strong>Google Play In-App Purchases:</strong> Native Android subscription management</li>
-    </ul>
-
-    <h2>🛣️ Roadmap</h2>
-
-    <h3>Coming Soon</h3>
-    <ul>
-      <li><strong>📱 iOS Release:</strong> Native iOS app with full feature parity</li>
-      <li><strong>🎧 Audio Summaries:</strong> AI-generated podcast-style audio content</li>
-      <li><strong>👥 Social Features:</strong> Share streaks and compete with friends</li>
-      <li><strong>📊 Advanced Analytics:</strong> Detailed learning insights and recommendations</li>
-      <li><strong>🎯 Custom Topics:</strong> Choose your preferred technology focus areas</li>
-    </ul>
-
-    <div class="contact-info">
-      <h3>📲 Stay Updated</h3>
-      <p>Want to be notified when CodeRoutine launches on iOS or when new features arrive?</p>
-      <p><strong>Follow the developer:</strong></p>
+    <section aria-labelledby="s0">
+      <h2 class="label" id="s0">Today's article</h2>
       <ul>
-        <li><a href="https://github.com/edodusi" target="_blank">GitHub</a> - Development updates and open source projects</li>
-        <li><a href="https://www.linkedin.com/in/edoardodusi/" target="_blank">LinkedIn</a> - Professional updates and announcements</li>
-        <li><a href="https://mastodon.social/@edodusi" target="_blank">Mastodon</a> - Daily thoughts and quick updates</li>
-        <li><a href="https://youtube.com/@edoardodusi" target="_blank">YouTube</a> - Development tutorials and app demos</li>
+        <li>Clean reader with highlighted code and adjustable text size</li>
+        <li>It opens where you left off, and works offline once downloaded</li>
+        <li>AI summary when you're short on time, also in Italian, Spanish, German and French</li>
+        <li>Up to 10 questions per article, answered by AI from its text</li>
+        <li>Many articles come as a podcast: an AI conversation between two voices, with background playback</li>
+        <li>Notes, saved articles and a 30-day backlog for busy days</li>
+        <li>Reading streak, topics and progress, and a weekly recap</li>
       </ul>
-    </div>
-
-    <div class="app-info">
-      <h3>🔐 Privacy & Security</h3>
-      <p>CodeRoutine respects your privacy:</p>
+    </section>
+    <section aria-labelledby="s1">
+      <h2 class="label" id="s1">Your own sources</h2>
       <ul>
-        <li><strong>Local Data:</strong> Reading history stored locally on your device</li>
-        <li><strong>Minimal Tracking:</strong> Only essential crash logs for app improvement</li>
-        <li><strong>No Personal Data:</strong> No email, name, or personal information required</li>
-        <li><strong>Secure API:</strong> Token-based authentication with regular rotation</li>
+        <li>An RSS reader next to the daily article, separate from your streak</li>
+        <li>Start from suggested sources, add any site, or import an OPML file</li>
+        <li>Public profiles from Mastodon, Bluesky and Threads (when open to the fediverse), without an account</li>
+        <li>One post per page or a list, with folders, search, and rules to hide or highlight words</li>
+        <li>Listen to a post with your phone's own voice</li>
       </ul>
-      <p><a href="privacy/">Read our full Privacy Policy →</a></p>
+    </section>
+    <section aria-labelledby="s2">
+      <h2 class="label" id="s2">On your phone</h2>
+      <ul>
+        <li>Translate articles and posts between English, Italian, Spanish, German and French. The text stays on your phone, and it works offline once a language is downloaded</li>
+        <li>Two translation engines to choose from: Firefox Translations, or Google Translate</li>
+        <li>Short summaries of RSS posts on phones that support Gemini Nano</li>
+      </ul>
+    </section>
+    <section aria-labelledby="s3">
+      <h2 class="label" id="s3">Made for reading</h2>
+      <ul>
+        <li>Terminal-style design with seven themes, dark and light</li>
+        <li>No ads, no account</li>
+        <li>One notification a day, if you want it</li>
+      </ul>
+    </section>
+    <div class="notes">
+      <p class="note">AI answers, summaries, translations and podcasts can contain mistakes. The original article is always one tap away.</p>
+      <p class="note">In-app translation with the Google engine is powered by Google Translate: <a href="https://cloud.google.com/translate">https://cloud.google.com/translate</a></p>
+      <p class="note">For readers aged 18 and over. Questions or problems: <a href="mailto:coderoutine@edoardodusi.com">coderoutine@edoardodusi.com</a></p>
     </div>
-
-    <footer style="margin-top: 60px; padding-top: 30px; border-top: 2px solid #e2e8f0; text-align: center; color: #718096;">
-      <p>&copy; 2025 Edoardo Dusi. All rights reserved.</p>
-      <p style="margin-top: 10px; font-size: 0.9rem;">Built with ❤️ for developers</p>
-    </footer>
-  </div>
+    <a class="cmd" href="https://play.google.com/store/apps/details?id=com.edodusi.coderoutine">get it on Google Play <span class="dots" aria-hidden="true"></span></a>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p class="br"><a href="privacy/">privacy policy</a></p>
+      <p>&copy; 2026 Edoardo Dusi. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>
