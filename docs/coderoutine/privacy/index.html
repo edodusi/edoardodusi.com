@@ -18,13 +18,13 @@
   </header>
   <main class="wrap doc">
     <h1>CodeRoutine Privacy <span class="end">Policy<span class="cursor" aria-hidden="true"></span></span></h1>
-    <p class="updated">Last updated: December 30, 2026</p>
+    <p class="updated">Last updated: January 1, 2027</p>
     <p>This policy covers the CodeRoutine app for Android (com.edodusi.coderoutine). The developer and data controller is Edoardo Dusi, Italy. For anything about privacy, write to <a href="mailto:coderoutine@edoardodusi.com">coderoutine@edoardodusi.com</a>.</p>
     <h2>In short</h2>
     <ul>
     <li>No account, no ads, no advertising identifiers. We don&#39;t sell data or build profiles.</li>
     <li>What you read, your notes, saved articles, streak, RSS sources and settings stay on your phone.</li>
-    <li>Some technical data does leave it: a notification token if you turn notifications on, crash reports, anonymous counts of the articles read, the questions you ask the AI, and the AI texts you choose to report.</li>
+    <li>Some technical data does leave it: a notification token if you turn notifications on, crash reports, a check that requests come from the real app, anonymous counts of the articles read, the questions you ask the AI, and the AI texts you choose to report.</li>
     <li>To show you articles and RSS posts, your phone contacts the sites that publish them, as a browser does.</li>
     </ul>
     <h2>What stays on your phone</h2>
@@ -36,23 +36,25 @@
     <p><strong>Notifications.</strong> If you allow them, we store a push token, the platform, your phone&#39;s model and the registration dates, to send you the daily notification. Expo and Google Firebase Cloud Messaging deliver it. If you turn notifications off in the app, we delete the token and the data stored with it. If your phone can no longer be reached, for example because you uninstalled the app, we mark the token as inactive, stop using it and delete it after 30 days.</p>
     <p><strong>Crash reports and diagnostics.</strong> Google Firebase Crashlytics receives crash and error details, phone model, Android and app version, basic session information and random installation identifiers. We use them to find and fix problems.</p>
     <p><strong>Technical requests.</strong> Like any online service, our servers receive your IP address with each request. We use it to limit abuse, storing for this only a coded form of it (a hash), and it can appear in our security logs. We don&#39;t use it to work out where you are.</p>
+    <p><strong>App integrity.</strong> To confirm that requests come from the real app, Google Play Integrity and Firebase App Check receive information about your phone, the app and its Google Play license. We only use the result to protect the service from abuse.</p>
     <p><strong>App updates.</strong> The app asks Expo whether an update is available. The request includes the operating system, the app version and a random token.</p>
     <h2>Sites your phone contacts directly</h2>
-    <p>The daily article, RSS feeds, site icons, pictures and article previews are downloaded by your phone from the sites that publish them. The same goes for public posts and replies on Mastodon, Bluesky and Threads. Posts from Threads are read through mastodon.social. Some pictures and previews are downloaded shortly before you reach them.</p>
+    <p>The daily article, RSS feeds, site icons, pictures and article previews are downloaded by your phone from the sites that publish them. The same goes for public posts and replies on Mastodon, Bluesky and Threads. Posts from Threads are read through mastodon.social. Some pictures and previews are downloaded shortly before you reach them. When you ask for the full article of an RSS post, your phone downloads that page from its site and keeps the text on the phone.</p>
+    <p>On Android, the app may also check your RSS sources while it is closed. You can turn this off in Settings.</p>
     <p>Those sites receive your IP address and ordinary technical information about the request. They can tell which page, feed or picture was requested. We don&#39;t add your name, an account or the app&#39;s identifier to these requests, and we don&#39;t receive the list of sources you follow. Each site handles the data under its own privacy policy. The same is true when you open a link in your browser or another app.</p>
     <h2>Features that work on your phone</h2>
     <p>Translations of articles and RSS posts, short summaries of RSS posts and reading posts aloud run on your phone. The text is not sent to us, Google or Mozilla. Language files are downloaded from Google or from Mozilla&#39;s public storage, which receive your IP address.</p>
     <p>Language recognition, translation with Google&#39;s engine and on-phone summaries use Google ML Kit. ML Kit sends Google data on performance and use: device and app information, identifiers of the installation or device, the languages involved, the size of the text, timings and errors. It does not send the text. See <a href="https://developers.google.com/ml-kit/terms">ML Kit terms and privacy</a>.</p>
     <h2>Who processes data for us</h2>
     <ul>
-    <li>Google (Google Cloud, Firebase, Vertex AI, ML Kit): <a href="https://policies.google.com/privacy">privacy policy</a></li>
+    <li>Google (Google Cloud, Firebase, Google Play Integrity, Vertex AI, ML Kit): <a href="https://policies.google.com/privacy">privacy policy</a></li>
     <li>Expo (notifications and app updates): <a href="https://expo.dev/privacy">privacy policy</a></li>
     </ul>
     <p>These companies may process data outside the European Union, including in the United States, with the safeguards described in their terms. We don&#39;t share your data with anyone else, unless the law requires it.</p>
     <h2>Why we may use this data</h2>
     <ul>
     <li>To provide what you ask for: answers from the AI and notifications.</li>
-    <li>For our legitimate interest in keeping the app working and secure: crash reports, article counts, reports about AI texts and abuse limits.</li>
+    <li>For our legitimate interest in keeping the app working and secure: crash reports, article counts, reports about AI texts, abuse limits and the check that requests come from the real app.</li>
     </ul>
     <p>Notifications need your permission, which you can withdraw at any time.</p>
     <h2>How long we keep it</h2>
